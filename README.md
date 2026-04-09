@@ -1,0 +1,1 @@
+# UTS-Kecerdasan-Buatan-Gausian-naive-Bayes-fuzzy-logic-
